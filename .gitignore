@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+studio_data/
+scratch/
+*.part
+.ipynb_checkpoints/
+.DS_Store

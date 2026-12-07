@@ -1,0 +1,4 @@
+# Orchestrator (CPU side). Model servers are installed by filmstudio/bootstrap.py on the cloud box.
+requests>=2.31
+pillow>=10.0
+# System packages needed: ffmpeg (with libass) and fonts-dejavu-core
